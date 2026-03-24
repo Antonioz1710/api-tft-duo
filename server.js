@@ -2,8 +2,12 @@ const express = require("express");
 
 const app = express();
 
-const RIOT_API_KEY = process.env.RIOT_API_KEY || "RGAPI-265279b8-a220-431e-a102-b093f9d53561";
+const RIOT_API_KEY = process.env.RIOT_API_KEY;
 const PORT = process.env.PORT || 3000;
+
+app.get("/riot.txt", (req, res) => {
+  res.send("548e06bc-7773-4d86-b6ce-7e4dccd14250");
+});
 
 app.get("/", (req, res) => {
   res.send("API TFT online");
